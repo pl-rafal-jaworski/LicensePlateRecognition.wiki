@@ -6,10 +6,10 @@ Cały kod opiera się na **pythonie w wersji 3** więc jest on także wymagany. 
 
 Aktywacja środowiska:
 
-`LicensePlateRecognition/plates$ source bin/activate`
+`>LicensePlateRecognition/plates$ source bin/activate`
 
 Instalacja odpowiednich bibliotek:
 
-`LicensePlateRecognition/plates$ pip install -r requirements.txt`
+`>LicensePlateRecognition/plates$ pip install -r requirements.txt`
 
 Wykonanie tych czynności pozwoli na uruchomienie programu.
