@@ -1,3 +1,5 @@
+# Projekt: Detekcja i odczytywanie tablic rejestracyjnych
+
 **Projekt grupy w składzie:**
 * Sylwia Badur
 * Rafał Jaworski
