@@ -2,11 +2,7 @@ System oparty jest o sieci neuronowe. Aby przyspieszyć ich działanie, niezbęd
 
 https://developer.nvidia.com/cuda-downloads
 
-Cały kod opiera się na **pythonie w wersji 3** więc jest on także wymagany. Projekt wymaga dodatkowych bibliotek, lecz kontrola ich wersji zapewniona jest dzięki wirtualnemu środowisku oraz menadżerowi bibliotek pip.
-
-Aktywacja środowiska:
-
-`>LicensePlateRecognition/plates$ source bin/activate`
+Cały kod opiera się na **pythonie w wersji 3** więc jest on także wymagany. Projekt wymaga dodatkowych bibliotek, lecz kontrola ich wersji zapewniona jest dziękimenadżerowi bibliotek pip.
 
 Instalacja odpowiednich bibliotek:
 
