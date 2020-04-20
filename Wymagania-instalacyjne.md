@@ -2,7 +2,7 @@ System oparty jest o sieci neuronowe. Aby przyspieszyć ich działanie, niezbęd
 
 https://developer.nvidia.com/cuda-downloads
 
-Cały kod opiera się na **pythonie w wersji 3** więc jest on także wymagany. Projekt wymaga dodatkowych bibliotek, lecz kontrola ich wersji zapewniona jest dziękimenadżerowi bibliotek pip.
+Cały kod opiera się na **pythonie w wersji 3.7** więc jest on także wymagany. Projekt wymaga dodatkowych bibliotek, lecz kontrola ich wersji zapewniona jest dzięki menadżerowi bibliotek pip.
 
 Instalacja odpowiednich bibliotek:
 
